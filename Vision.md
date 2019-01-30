@@ -1,0 +1,1 @@
+Vision for what Ethereum could be.
